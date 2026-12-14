@@ -6,6 +6,7 @@ Changes in this fork relative to [gongloo/TigoTell](https://github.com/gongloo/T
 
 - Module power is now calculated as `Vin × Iin` (input power, as in the Tigo app) instead of `Vout × Iin`, which reported almost nothing whenever an optimizer was regulating down. Affects the dashboard, layout view, MQTT/Home Assistant and InfluxDB.
 - The dashboard power cards show the optimizer duty cycle in percent (100 % = not regulating).
+- The build platform is pinned to pioarduino 55.03.312 (Arduino core 3.3.12, ESP-IDF 5.5.5) and AsyncTCP to 3.5.0. The floating `stable` platform had moved to Arduino core 4.0 / ESP-IDF 6.1, and firmware built with it ran unstably.
 
 ## 0.2.10.11
 
