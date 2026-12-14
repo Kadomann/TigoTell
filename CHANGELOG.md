@@ -2,6 +2,11 @@
 
 Changes in this fork relative to [gongloo/TigoTell](https://github.com/gongloo/TigoTell) 0.2.10. Fork versions add a fourth number to the upstream version they are based on.
 
+## 0.2.10.12
+
+- Module power is now calculated as `Vin × Iin` (input power, as in the Tigo app) instead of `Vout × Iin`, which reported almost nothing whenever an optimizer was regulating down. Affects the dashboard, layout view, MQTT/Home Assistant and InfluxDB.
+- The dashboard power cards show the optimizer duty cycle in percent (100 % = not regulating).
+
 ## 0.2.10.11
 
 - Node-table module IDs carry bit 0x8000 while power reports do not; the bit is now stripped so barcodes attach to the right modules instead of creating duplicate entries.
