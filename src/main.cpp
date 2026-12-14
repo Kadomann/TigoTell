@@ -606,7 +606,7 @@ void publishMqtt() {
     if (now - val.last_updated > kMqttStaleMs)
       continue;
     const auto &frame = val.frame;
-    float power = frame->voltage_out * frame->current_in;
+    float power = frame->voltage_in * frame->current_in;
     totalPower += power;
     activeNodes++;
 
